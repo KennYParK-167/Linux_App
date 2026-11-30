@@ -22,13 +22,9 @@ Ce dépôt regroupe des liens directs et des notes rapides vers des applications
 
 ## Logiciels & Liens
 
-<div align="center">
-
-[![Rechercher dans ce dépôt](https://img.shields.io/badge/%F0%9F%94%8D_Rechercher_un_logiciel_dans_ce_d%C3%A9p%C3%B4t...-1F2937?style=for-the-badge&logo=github&logoColor=22C55E)](https://github.com/TON_PSEUDO/TON_REPO/search)
+[![Rechercher dans le dépôt](https://img.shields.io/badge/🔍_Rechercher_dans_le_dépôt_(Ctrl+F)-161b22?style=for-the-badge&color=22C55E)](https://github.com/TON_PSEUDO/TON_REPO/search)
 
 [Sites directs](#sites-directs) • [Dépôts GitHub](#dépôts-github)
-
-</div>
 
 ### Sites directs
 
@@ -37,6 +33,8 @@ Ce dépôt regroupe des liens directs et des notes rapides vers des applications
 ### Dépôts GitHub
 
 - <img src="./ASSETS/opensource-icon.svg" alt="pastille verte" height="14" /> **[Cloudflare WARP on Kali Linux](https://github.com/MasterCode112/How-To-Install-and-use-Cloudflare-WARP-on-Kali-Linux)** — Guide et script pour installer et utiliser Cloudflare WARP sur Kali Linux.
+
+
 ---
 
 ## Contribution
