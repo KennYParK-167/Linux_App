@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://pngtree.com/so/open-source-icon" alt="Open Source Icon" width="140" style="border-radius: 12px;" />
+<img src="./ASSETS/opensource-icon.svg" alt="Open Source Icon" width="140" style="border-radius: 12px;" />
 
 # Linux Software Hub
 
