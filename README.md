@@ -22,11 +22,11 @@ Ce dépôt regroupe des liens directs et des notes rapides vers des applications
 
 ## Logiciels & Liens
 
-* <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, sans télémétrie Microsoft.
-* <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[kitty](https://sw.kovidgoyal.net/kitty/)** — Émulateur de terminal rapide, GPU-accéléré et personnalisable.
-* <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[btop](https://github.com/aristocratos/btop)** — Moniteur système en terminal clair et réactif (CPU, RAM, disques, réseau).
-* <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[Timeshift](https://github.com/linuxmint/timeshift)** — Outil de snapshots système pour restaurer facilement l'état de l'OS.
-* <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[Flatpak](https://flatpak.org/)** — Système de distribution d'applications sandboxées compatible avec la plupart des distros.
+* <img src="./ASSETS/opensource-icon.svg" alt="pastille verte" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, sans télémétrie Microsoft.
+* <img src="./ASSETS/opensource-icon.svg" alt="pastille verte" height="14" /> **[kitty](https://sw.kovidgoyal.net/kitty/)** — Émulateur de terminal rapide, GPU-accéléré et personnalisable.
+* <img src="./ASSETS/opensource-icon.svg" alt="pastille verte" height="14" /> **[btop](https://github.com/aristocratos/btop)** — Moniteur système en terminal clair et réactif (CPU, RAM, disques, réseau).
+* <img src="./ASSETS/opensource-icon.svg" alt="pastille verte" height="14" /> **[Timeshift](https://github.com/linuxmint/timeshift)** — Outil de snapshots système pour restaurer facilement l'état de l'OS.
+* <img src="./ASSETS/opensource-icon.svg" alt="pastille verte" height="14" /> **[Flatpak](https://flatpak.org/)** — Système de distribution d'applications sandboxées compatible avec la plupart des distros.
 
 ---
 
