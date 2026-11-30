@@ -33,12 +33,20 @@
 ### <img src="https://cdn.simpleicons.org/googlechrome/22C55E" alt="" width="18" height="18" /> Sites directs
 
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, sans télémétrie Microsoft.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://misterdownloadmanager.com/)** — Site officiel du gestionnaire de téléchargements léger et multi-connexions pour Linux.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[LibreOffice](https://fr.libreoffice.org/)** — Suite bureautique libre et complète (traitement de texte, tableur, présentation) pour Linux.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://www.onlyoffice.com/fr)** — Site officiel de la suite bureautique open source compatible Microsoft Office pour Linux.
+
 
 <br />
 
 ### <img src="https://cdn.simpleicons.org/github/ffffff" alt="" width="18" height="18" /> Dépôts GitHub
 
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Cloudflare WARP on Kali Linux](https://github.com/MasterCode112/How-To-Install-and-use-Cloudflare-WARP-on-Kali-Linux)** — Guide et script pour installer et utiliser Cloudflare WARP sur Kali Linux.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)** — Gestionnaire de téléchargements léger et rapide pour accélérer et organiser ses fichiers sous Linux.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://github.com/ONLYOFFICE)** — Dépôt officiel de la suite bureautique open source (documents, tableurs, présentations et collaboration).
+
+
 
 ---
 
