@@ -18,13 +18,11 @@
 
 ---
 
-## Logiciels & Liens
-
 <div align="center">
 
 [![Rechercher](https://img.shields.io/badge/Rechercher_un_logiciel_(Ctrl_+_F)-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/TON_PSEUDO/TON_REPO/search)
 
-[**Sites directs**](#sites-directs) • [**Dépôts GitHub**](#dépôts-github)
+[**Sites directs**](#sites-directs) • [**Dépôts GitHub**](#dépôts-github) • [**Guides / Wiki / Forum**](#guides--wiki--forum)
 
 </div>
 
@@ -37,7 +35,6 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[LibreOffice](https://fr.libreoffice.org/)** — Suite bureautique libre et complète (traitement de texte, tableur, présentation) pour Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://www.onlyoffice.com/fr)** — Site officiel de la suite bureautique open source compatible Microsoft Office pour Linux.
 
-
 <br />
 
 ### <img src="https://cdn.simpleicons.org/github/ffffff" alt="" width="18" height="18" /> Dépôts GitHub
@@ -46,7 +43,11 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)** — Gestionnaire de téléchargements léger et rapide pour accélérer et organiser ses fichiers sous Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://github.com/ONLYOFFICE)** — Dépôt officiel de la suite bureautique open source (documents, tableurs, présentations et collaboration).
 
+<br />
 
+### <img src="https://cdn-icons-png.flaticon.com/512/5402/5402751.png" alt="" width="18" height="18" /> Guides / Wiki / Forum
+
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Debian Wiki — Steam](https://wiki.debian.org/Steam)** — Documentation officielle pour installer et configurer Steam sur Debian et ses dérivés.
 
 ---
 
