@@ -22,21 +22,21 @@
 
 <div align="center">
 
-[![Rechercher](https://img.shields.io/badge/🔍_Rechercher_un_logiciel_(Ctrl_+_F)-161B22?style=for-the-badge&labelColor=0D1117&color=22C55E)](https://github.com/TON_PSEUDO/TON_REPO/search)
+[![Rechercher](https://img.shields.io/badge/Rechercher_un_logiciel_(Ctrl_+_F)-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/TON_PSEUDO/TON_REPO/search)
 
-[**Sites directs**](#-sites-directs) • [**Dépôts GitHub**](#-dépôts-github)
+[**Sites directs**](#sites-directs) • [**Dépôts GitHub**](#dépôts-github)
 
 </div>
 
 <br />
 
-### 🌐 Sites directs
+### <img src="https://cdn.simpleicons.org/googlechrome/22C55E" alt="" width="18" height="18" /> Sites directs
 
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, sans télémétrie Microsoft.
 
 <br />
 
-### 🐙 Dépôts GitHub
+### <img src="https://cdn.simpleicons.org/github/ffffff" alt="" width="18" height="18" /> Dépôts GitHub
 
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Cloudflare WARP on Kali Linux](https://github.com/MasterCode112/How-To-Install-and-use-Cloudflare-WARP-on-Kali-Linux)** — Guide et script pour installer et utiliser Cloudflare WARP sur Kali Linux.
 
