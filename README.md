@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://images.unsplash.com/photo-1629654297299-c8506221ca97?auto=format&fit=crop&w=900&q=80" alt="Linux Terminal Banner" width="520" style="border-radius: 12px;" />
+<img src="https://pngtree.com/so/open-source-icon" alt="Open Source Icon" width="140" style="border-radius: 12px;" />
 
 # Linux Software Hub
 
@@ -21,8 +21,6 @@ Ce dépôt regroupe des liens directs et des notes rapides vers des applications
 ---
 
 ## Logiciels & Liens
-
-> Astuce : Sur GitHub, les styles CSS complexes sur les balises `<img>` peuvent être filtrés. Pour garder un rendu rond fiable partout, utilise des icônes au format circulaire (ou des badges verts) et remplace les liens d'exemple par les liens officiels.
 
 * <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, sans télémétrie Microsoft.
 * <img src="https://img.shields.io/badge/-%E2%97%90-22C55E?style=flat-square" alt="pastille verte" height="14" /> **[kitty](https://sw.kovidgoyal.net/kitty/)** — Émulateur de terminal rapide, GPU-accéléré et personnalisable.
