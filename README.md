@@ -34,6 +34,8 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://misterdownloadmanager.com/)** — Site officiel du gestionnaire de téléchargements léger et multi-connexions pour Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[LibreOffice](https://fr.libreoffice.org/)** — Suite bureautique libre et complète (traitement de texte, tableur, présentation) pour Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://www.onlyoffice.com/fr)** — Site officiel de la suite bureautique open source compatible Microsoft Office pour Linux.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Manga Downloader](https://mangadownloader.cat/)** — Site officiel et documentation de l'outil CLI pour télécharger et archiver des mangas hors ligne.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Sonor](https://sonor.fi/)** — Site officiel d'outils et logiciels liés au son, à l'audio ou à la création musicale.
 
 <br />
 
@@ -42,12 +44,15 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Cloudflare WARP on Kali Linux](https://github.com/MasterCode112/How-To-Install-and-use-Cloudflare-WARP-on-Kali-Linux)** — Guide et script pour installer et utiliser Cloudflare WARP sur Kali Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)** — Gestionnaire de téléchargements léger et rapide pour accélérer et organiser ses fichiers sous Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://github.com/ONLYOFFICE)** — Dépôt officiel de la suite bureautique open source (documents, tableurs, présentations et collaboration).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[manga-downloader](https://github.com/elboletaire/manga-downloader)** — Outil en ligne de commande pour télécharger des mangas depuis différents sites afin de les lire hors ligne.
 
 <br />
 
 ### <img src="https://cdn-icons-png.flaticon.com/512/5402/5402751.png" alt="" width="18" height="18" /> Guides / Wiki / Forum
 
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Debian Wiki — Steam](https://wiki.debian.org/Steam)** — Documentation officielle pour installer et configurer Steam sur Debian et ses dérivés.
+
+
 
 ---
 
