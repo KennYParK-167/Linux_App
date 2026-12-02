@@ -39,6 +39,8 @@
 https://downtify.henriquesebastiao.com/fr/
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Canvix](https://canvix.app/)** — Site officiel de l'application pour le dessin, le canevas ou l'espace de travail visuel.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[concat](https://concat.standalones.org/)** — Site officiel et documentation de l'outil autonome pour concaténer ou assembler des fichiers et médias.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://voicestudio.sh/fr/)** — Site officiel (version française) d'un outil open source local de clonage vocal, synthèse vocale, doublage vidéo et transcription audio.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenSEO](https://openseo.so/)** — Site officiel d'une plateforme SEO open source auto-hébergeable (recherche de mots-clés, suivi de position, backlinks, audits et visibilité IA) avec intégration MCP.
 
 <br />
 
@@ -59,6 +61,8 @@ https://downtify.henriquesebastiao.com/fr/
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[musike](https://github.com/Ernani1234/musike)** — Dépôt GitHub open source dédié à la musique, à la lecture audio ou aux outils musicaux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[apkstart](https://github.com/RoutineMiku/apkstart)** — Dépôt GitHub open source pour un outil ou utilitaire lié au lancement ou à la gestion d'APK.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[apk-starter](https://github.com/Jimbambuli/apk-starter)** — Dépôt GitHub open source pour un outil ou utilitaire lié au démarrage ou à la gestion d'APK.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** — Dépôt GitHub open source pour un outil de synthèse vocale, de clonage de voix ou de traitement audio.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Dépôt GitHub open source pour un outil ou une application liée au référencement (SEO) et à l'optimisation web.
 
 <br />
 
