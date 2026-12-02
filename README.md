@@ -22,7 +22,7 @@
 
 [![Rechercher](https://img.shields.io/badge/Rechercher_un_logiciel_(Ctrl_+_F)-22C55E?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117)](https://github.com/TON_PSEUDO/TON_REPO/search)
 
-[**Sites directs**](#sites-directs) • [**Dépôts GitHub**](#dépôts-github) • [**Guides / Wiki / Forum**](#guides--wiki--forum)
+[**Sites directs**](#sites-directs) • [**Dépôts GitHub**](#dépôts-github) • [**Guides / Wiki / Forum**](#guides--wiki--forum--link)
 
 </div>
 
@@ -30,17 +30,17 @@
 
 ### <img src="https://cdn.simpleicons.org/googlechrome/22C55E" alt="" width="18" height="18" /> Sites directs
 
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, sans télémétrie Microsoft.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VSCodium](https://vscodium.com/)** — Éditeur de code open source basé sur VS Code, compilé sans télémétrie ni pisteurs Microsoft.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://misterdownloadmanager.com/)** — Site officiel du gestionnaire de téléchargements léger et multi-connexions pour Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[LibreOffice](https://fr.libreoffice.org/)** — Suite bureautique libre et complète (traitement de texte, tableur, présentation) pour Linux.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://www.onlyoffice.com/fr)** — Site officiel de la suite bureautique open source compatible Microsoft Office pour Linux.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://www.onlyoffice.com/fr)** — Site officiel de la suite bureautique open source compatible avec les formats Microsoft Office.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Manga Downloader](https://mangadownloader.cat/)** — Site officiel et documentation de l'outil CLI pour télécharger et archiver des mangas hors ligne.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Sonor](https://sonor.fi/)** — Site officiel d'outils et logiciels liés au son, à l'audio ou à la création musicale.
-https://downtify.henriquesebastiao.com/fr/
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Canvix](https://canvix.app/)** — Site officiel de l'application pour le dessin, le canevas ou l'espace de travail visuel.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[concat](https://concat.standalones.org/)** — Site officiel et documentation de l'outil autonome pour concaténer ou assembler des fichiers et médias.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://voicestudio.sh/fr/)** — Site officiel (version française) d'un outil open source local de clonage vocal, synthèse vocale, doublage vidéo et transcription audio.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenSEO](https://openseo.so/)** — Site officiel d'une plateforme SEO open source auto-hébergeable (recherche de mots-clés, suivi de position, backlinks, audits et visibilité IA) avec intégration MCP.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Sonor](https://sonor.fi/)** — Lecteur de musique et outil de découverte musicale pour serveurs auto-hébergés (Navidrome, Subsonic, Jellyfin, Emby).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Downtify](https://downtify.henriquesebastiao.com/fr/)** — Téléchargeur de musique auto-hébergé avec lecteur intégré (compatible liens Spotify, YouTube Music, Deezer et SoundCloud).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Canvix](https://canvix.app/)** — Outil de design graphique libre et auto-hébergeable (alternative open source à Canva avec collaboration en temps réel).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Concat](https://concat.standalones.org/)** — Éditeur vidéo local-first, gratuit et open source (alternative à CapCut).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://voicestudio.sh/fr/)** — Outil open source local de clonage vocal, synthèse vocale, doublage vidéo et transcription audio.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenSEO](https://openseo.so/)** — Plateforme SEO open source auto-hébergeable (recherche de mots-clés, suivi de position, backlinks, audits et visibilité IA) avec intégration MCP.
 
 <br />
 
@@ -50,19 +50,19 @@ https://downtify.henriquesebastiao.com/fr/
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Mister Download Manager](https://github.com/anefzaoui/misterdownloadmanager)** — Gestionnaire de téléchargements léger et rapide pour accélérer et organiser ses fichiers sous Linux.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ONLYOFFICE](https://github.com/ONLYOFFICE)** — Dépôt officiel de la suite bureautique open source (documents, tableurs, présentations et collaboration).
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[manga-downloader](https://github.com/elboletaire/manga-downloader)** — Outil en ligne de commande pour télécharger des mangas depuis différents sites afin de les lire hors ligne.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[vsrustium](https://github.com/rokartur/vsrustium)** — Dépôt GitHub lié à l'écosystème VSCodium / Rust pour Linux.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[downtify](https://github.com/henriquesebastiao/downtify)** — Utilitaire ou outil open source pour télécharger de la musique ou des médias audio depuis Spotify.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[canvix](https://github.com/mir-ashiq/canvix)** — Dépôt GitHub pour un outil ou projet autour du dessin, du canevas ou de l'interface graphique.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[hop](https://github.com/arjun-ingole/hop)** — Dépôt GitHub d'un outil ou projet léger pour Linux.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[elixiroffice](https://github.com/leag1234/elixiroffice)** — Dépôt GitHub d'une suite ou d'un outil bureautique open source.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[WeftCut](https://github.com/WeftCut/WeftCut)** — Dépôt GitHub d'un outil ou éditeur lié au montage ou à la découpe vidéo/média open source.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[concat](https://github.com/jub0t/concat)** — Dépôt GitHub pour un outil de concaténation ou de manipulation de flux/fichiers en ligne de commande.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[streambert](https://github.com/truelockmc/streambert)** — Dépôt GitHub open source pour le streaming ou la gestion de flux multimédia.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[musike](https://github.com/Ernani1234/musike)** — Dépôt GitHub open source dédié à la musique, à la lecture audio ou aux outils musicaux.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[apkstart](https://github.com/RoutineMiku/apkstart)** — Dépôt GitHub open source pour un outil ou utilitaire lié au lancement ou à la gestion d'APK.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[apk-starter](https://github.com/Jimbambuli/apk-starter)** — Dépôt GitHub open source pour un outil ou utilitaire lié au démarrage ou à la gestion d'APK.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** — Dépôt GitHub open source pour un outil de synthèse vocale, de clonage de voix ou de traitement audio.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Dépôt GitHub open source pour un outil ou une application liée au référencement (SEO) et à l'optimisation web.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VSRustium](https://github.com/rokartur/vsrustium)** — Réécriture native de VS Code en Rust (via GPUI), plus légère en mémoire et sans Electron ni télémétrie.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[downtify](https://github.com/henriquesebastiao/downtify)** — Téléchargeur et lecteur de musique auto-hébergé avec gestion des métadonnées, pochettes et paroles synchronisées.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Canvix](https://github.com/mir-ashiq/canvix)** — Éditeur de design graphique open source (alternative à Canva) avec glisser-déposer, modèles et export local.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[hop](https://github.com/arjun-ingole/hop)** — Utilitaire Windows permettant d'installer Linux en dual-boot (ou de remplacer Windows) sans clé USB.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ElixirOffice](https://github.com/leag1234/elixiroffice)** — Suite bureautique open source (hors ligne ou auto-hébergée) conçue pour retrouver l'interface et la compatibilité de Microsoft Office.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[WeftCut](https://github.com/WeftCut/WeftCut)** — Éditeur de montage vidéo open source pilotable par des agents IA via le protocole MCP.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Concat](https://github.com/jub0t/concat)** — Éditeur vidéo multiplateforme, open source et local-first conçu comme une alternative libre à CapCut.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Streambert](https://github.com/truelockmc/streambert)** — Application de bureau Electron sans publicité pour regarder en streaming et télécharger des films, séries et animés.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Musike](https://github.com/Ernani1234/musike)** — Lecteur audio et vidéo open source pour le catalogue YouTube Music, sans compte ni publicité.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ApkStart](https://github.com/RoutineMiku/apkstart)** — Lanceur Windows permettant d'exécuter des applications Android (APK) dans des fenêtres individuelles via un runtime QEMU intégré.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[APK Starter](https://github.com/Jimbambuli/apk-starter)** — Outil pour lancer des applications Android (APK) nativement sur le bureau Linux via Flatpak et Android Translation Layer (sans émulateur).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** — Application locale open source de synthèse vocale, clonage de voix, doublage vidéo et transcription audio.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Plateforme SEO open source auto-hébergeable (suivi de mots-clés, audits techniques, backlinks et intégration MCP).
 
 <br />
 
@@ -70,8 +70,7 @@ https://downtify.henriquesebastiao.com/fr/
 
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Debian Wiki — Steam](https://wiki.debian.org/Steam)** — Documentation officielle pour installer et configurer Steam sur Debian et ses dérivés.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Streambert (SourceForge Mirror)](https://sourceforge.net/projects/streambert.mirror/)** — Miroir officiel de téléchargement sur SourceForge pour les binaires et archives de Streambert.
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[apkstart (SourceForge Mirror)](https://sourceforge.net/projects/apkstart.mirror/)** — Miroir de téléchargement sur SourceForge pour les binaires et archives de apkstart.
-
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ApkStart (SourceForge Mirror)](https://sourceforge.net/projects/apkstart.mirror/)** — Miroir de téléchargement sur SourceForge pour les binaires et archives de ApkStart.
 
 ---
 
