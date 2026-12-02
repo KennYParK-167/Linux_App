@@ -63,6 +63,7 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[APK Starter](https://github.com/Jimbambuli/apk-starter)** — Outil pour lancer des applications Android (APK) nativement sur le bureau Linux via Flatpak et Android Translation Layer (sans émulateur).
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** — Application locale open source de synthèse vocale, clonage de voix, doublage vidéo et transcription audio.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Plateforme SEO open source auto-hébergeable (suivi de mots-clés, audits techniques, backlinks et intégration MCP).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Dépôt GitHub open source pour un outil ou une application liée au référencement (SEO) et à l'optimisation web.
 
 <br />
 
