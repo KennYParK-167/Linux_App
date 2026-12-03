@@ -41,6 +41,10 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Concat](https://concat.standalones.org/)** — Éditeur vidéo local-first, gratuit et open source (alternative à CapCut).
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://voicestudio.sh/fr/)** — Outil open source local de clonage vocal, synthèse vocale, doublage vidéo et transcription audio.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenSEO](https://openseo.so/)** — Plateforme SEO open source auto-hébergeable (recherche de mots-clés, suivi de position, backlinks, audits et visibilité IA) avec intégration MCP.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Ladybird](https://ladybird.org/)** — Site officiel d'un navigateur web open source indépendant conçu à partir de zéro pour le web moderne.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Paca](https://paca-ai.org/)** — Site officiel de Paca, plateforme open source (Apache-2.0) et auto-hébergeable de gestion de projet Scrum où humains et agents IA collaborent sur un tableau commun, avec documentation unifiée, environnements persistants et support MCP/plugins WASM.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenCut](https://opencut.app/)** — Site officiel d'OpenCut, éditeur vidéo open source (licence MIT) alternatif à CapCut en cours de réécriture avec un cœur Rust multiplateforme (web, bureau et mobile).
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Lithe](https://lithe.top/)** — Site officiel de Lithe (Lithe-IDEA), un EDI léger et multiplateforme open source (licence Apache-2.0) orienté développement Java/Spring Boot et collaboration IA avec paquets Linux et architecture modulaire.
 
 <br />
 
@@ -63,7 +67,11 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[APK Starter](https://github.com/Jimbambuli/apk-starter)** — Outil pour lancer des applications Android (APK) nativement sur le bureau Linux via Flatpak et Android Translation Layer (sans émulateur).
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[VoiceStudio](https://github.com/debpalash/VoiceStudio)** — Application locale open source de synthèse vocale, clonage de voix, doublage vidéo et transcription audio.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Plateforme SEO open source auto-hébergeable (suivi de mots-clés, audits techniques, backlinks et intégration MCP).
-- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[open-seo](https://github.com/every-app/open-seo)** — Dépôt GitHub open source pour un outil ou une application liée au référencement (SEO) et à l'optimisation web.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[openidea](https://github.com/l0ng-ai/openidea)** — Dépôt GitHub d'un IDE open source (licence Apache-2.0) au cœur Rust reprenant les raccourcis, fenêtres d'outils et la recherche globale d'IntelliJ IDEA pour plus de 60 langages sur Linux, macOS et Windows.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[paca](https://github.com/Paca-AI/paca)** — Dépôt GitHub open source (Apache-2.0) d'une plateforme de gestion de projet auto-hébergeable orientée IA (alternative à Jira, Trello, ClickUp et Monday) où humains et agents IA collaborent sur un tableau Scrum configurable et extensible via plugins WASM.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[AndroidMic](https://github.com/teamclouday/AndroidMic)** — Dépôt GitHub open source (GPL-3.0) permettant d'utiliser un appareil Android comme microphone pour PC via Wi-Fi (TCP/UDP), USB ADB ou USB Serial, avec traitement audio (réduction de bruit, visualisation d'onde, paramètres personnalisables) et prise en charge de Linux (PipeWire/PulseAudio, AppImage, Nix), Windows et macOS.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenCut](https://github.com/opencut-app/opencut)** — Dépôt GitHub d'un éditeur vidéo open source (licence MIT) alternatif à CapCut, en cours de réécriture avec un cœur Rust multiplateforme (web, bureau et mobile), une architecture à plugins, une API d'éditeur, un serveur MCP pour agents IA, un mode headless et un onglet de script intégré.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Lithe-IDEA](https://github.com/1lck/Lithe-IDEA)** — Dépôt GitHub d'un EDI léger et multiplateforme (licence Apache-2.0) orienté développement Java/Spring Boot et collaboration IA, propulsé par un cœur Rust et Viva (Go) avec démarrage rapide, outils et serveurs LSP/débogage à la demande, gestion Git/worktrees, support MCP et paquets Linux (DEB, RPM, tar.gz pour x64 et ARM64).
 
 <br />
 
@@ -72,6 +80,7 @@
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Debian Wiki — Steam](https://wiki.debian.org/Steam)** — Documentation officielle pour installer et configurer Steam sur Debian et ses dérivés.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[Streambert (SourceForge Mirror)](https://sourceforge.net/projects/streambert.mirror/)** — Miroir officiel de téléchargement sur SourceForge pour les binaires et archives de Streambert.
 - <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[ApkStart (SourceForge Mirror)](https://sourceforge.net/projects/apkstart.mirror/)** — Miroir de téléchargement sur SourceForge pour les binaires et archives de ApkStart.
+- <img src="./ASSETS/opensource-icon.svg" alt="" height="14" /> **[OpenIDEA v0.1.53 (SourceForge Mirror)](https://sourceforge.net/projects/openidea.mirror/files/v0.1.53/)** — Miroir de téléchargement sur SourceForge pour la version `v0.1.53` de l'EDI open source OpenIDEA (avec notamment un diagramme ER interactif de base de données et des corrections de raccourcis clavier).
 
 ---
 
